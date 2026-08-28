@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "941899139653",
+    "project_id": "last-location-cff6d",
+    "storage_bucket": "last-location-cff6d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:941899139653:android:d950e6fc97bdb17d9a312c",
+        "android_client_info": {
+          "package_name": "com.example.lastlocation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeJI7R8TTwT55rBqPsPzxW7X1IEPGhBgs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
